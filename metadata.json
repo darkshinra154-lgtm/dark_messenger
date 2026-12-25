@@ -1,0 +1,6 @@
+{
+  "name": "Digital Chat",
+  "description": "منصة تواصل ومراسلة متكاملة شبيهة بواتساب (أندرويد + خادم Node.js بـ Passport.js وملفات JSON) مع مزامنة ذكية دون اتصال ودعم متعدد اللغات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
